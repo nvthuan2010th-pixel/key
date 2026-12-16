@@ -1,0 +1,3 @@
+# khoá tần số quét 120Hz
+settings put system peak_refresh_rate 120.0
+settings put system min_refresh_rate 120.0
