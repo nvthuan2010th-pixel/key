@@ -60,4 +60,28 @@ settings delete global game_driver_all_apps
 cmd power set-mode 0
 settings put global low_power 0
 cmd power set-power-save-mode-enabled false
+# 1. Khôi phục toàn bộ quyền appops về mặc định
+cmd appops set "<app_đã_chọn>" MANAGE_EXTERNAL_STORAGE default
+cmd appops set "<app_đã_chọn>" LEGACY_STORAGE default
+cmd appops set "<app_đã_chọn>" WRITE_SETTINGS default
+cmd appops set "<app_đã_chọn>" READ_EXTERNAL_STORAGE default
+cmd appops set "<app_đã_chọn>" RUN_ANY_IN_BACKGROUND default
+cmd appops set "<app_đã_chọn>" RUN_IN_BACKGROUND default
+cmd appops set "<app_đã_chọn>" START_FOREGROUND default
+cmd appops set "<app_đã_chọn>" GET_USAGE_STATS default
+
+# 2. Đưa trạng thái cảm biến của app về mặc định
+cmd sensorservice set-uid-state "<app_đã_chọn>" default
+
+# 3. Xóa sạch cấu hình device_config đã ghi đè (chỉ cần 1 dòng delete cho mỗi namespace)
+cmd device_config delete connectivity "<app_đã_chọn>"
+cmd device_config delete game_overlay "<app_đã_chọn>"
+
+# 4. Xóa các key settings cảm ứng & ưu tiên luồng đã tự thêm
+settings delete system windowsmgr.max_events_per_sec
+settings delete system view.touch_slop
+settings delete system view.scroll_friction
+settings delete system ro.min_pointer_dur
+settings delete global input_thread_priority
+settings delete global render_thread_priority
 
