@@ -1,1 +1,63 @@
+# 1. Phản hồi rung & độ trễ chạm
+settings put system haptic_feedback_enabled 1
+settings delete system touch_reaction_latency
+settings delete global lock_click
+settings delete system hardware_acceleration
+settings put system pointer_speed 0
+settings delete global peripheral_input_delay
+settings delete global input_queue_size
+settings put secure long_press_timeout 400
+settings delete global touch_chip_enhancement
+
+# 2. Tần số quét & hiển thị / GPU
+settings delete system peak_refresh_rate
+settings delete system min_refresh_rate
+settings delete global android.game_interventions
+settings put global low_power 0
+settings delete global hardware_accelerated
+settings put global disable_hw_overlays 0
+settings delete global debug.egl.hw
+settings delete global debug.hwui.renderer
+settings delete global surface_view
+settings delete global GPUTUNER_FREEZE_APP
+
+# 3. Power / Multicast / Game mode
+cmd power set-fixed-performance-mode-enabled false
+settings delete system multicore_packet_scheduler
+settings delete global game_loading_boost
+
+# 4. RAM / Process / TRIM / Animation
+settings delete global cached_apps_freezer
+settings delete global activity_manager_constants
+settings delete global sys.config.max_starting_apps
+settings delete global fstrim_mandatory_interval
+settings put global window_animation_scale 1.0
+settings put global transition_animation_scale 1.0
+settings put global animator_duration_scale 1.0
+settings put system show_touches 0
+settings delete global game_auto_mode
+settings delete global Game_Screen_Ratio
+
+# 5. Wi-Fi & kết nối thích ứng
+settings put global wifi_scan_always_enabled 1
+settings put global wifi_sleep_policy 0
+settings delete global adaptive_connectivity_enabled
+# 1. Đưa app về chế độ quản lý pin mặc định của hệ thống
+am set-standby-bucket <app_đã_chọn> working_set
+cmd deviceidle whitelist -<app_đã_chọn>
+
+# 2. Mở khóa tần số quét về mặc định của ROM
+settings delete system peak_refresh_rate
+settings delete system min_refresh_rate
+settings delete secure user_refresh_rate
+settings delete secure miui_refresh_rate
+
+# 3. Khôi phục cảm ứng & driver đồ họa
+settings delete secure touch_sensitivity_enabled
+settings delete global game_driver_all_apps
+
+# 4. Đưa chế độ nguồn & tiết kiệm pin về mặc định
+cmd power set-mode 0
+settings put global low_power 0
+cmd power set-power-save-mode-enabled false
 
