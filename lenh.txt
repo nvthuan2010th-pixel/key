@@ -1,3 +1,114 @@
+Am set-standby-bucket < app đã chọn >
+cmd deviceidle whitelist +< app đã chọn >
 # khoá tần số quét 120Hz
 settings put system peak_refresh_rate 120.0
 settings put system min_refresh_rate 120.0
+settings put secure touch_sensitivity_enabled 1
+settings put global game_driver_all_apps 1
+settings put secure user_refresh_rate 1
+
+settings put secure miui_refresh_rate 1
+cmd power set-mode 0
+settings put global low_power 0
+settings put global low_power 0
+cmd power set-power-save-mode-enabled false
+Settings put system haptic_feedback_enabled 0
+settings put system touch_reaction_latency 0
+settings put global lock_click 355
+settings put system hardware_acceleration 1
+settings put system pointer_speed 7
+settings put global peripheral_input_delay 0
+settings put global input_queue_size 100
+settings put secure long_press_timeout 100
+settings put global touch_chip_enhancement 1
+settings put system peak_refresh_rate 120.0
+settings put system min_refresh_rate 120.0
+settings put global android.game_interventions 0
+settings put global low_power 0
+settings put global hardware_accelerated 1
+settings put global disable_hw_overlays 1
+settings put global debug.egl.hw 1
+settings put global debug.hwui.renderer skiagl
+settings put global surface_view 10
+settings put global GPUTUNER_FREEZE_APP 0
+cmd power set-fixed-performance-mode-enabled true
+settings put system multicore_packet_scheduler 1
+settings put global game_loading_boost 1
+settings put global cached_apps_freezer disabled
+settings put global activity_manager_constants max_cached_processes=1024
+settings put global sys.config.max_starting_apps 10
+settings put global fstrim_mandatory_interval 1
+settings put global window_animation_scale 0.5
+settings put global transition_animation_scale 0.5
+settings put global animator_duration_scale 0.5
+settings put system show_touches 0
+settings put global game_auto_mode 1
+settings put global Game_Screen_Ratio 1
+settings put global wifi_scan_always_enabled 0
+settings put global wifi_sleep_policy 2
+settings put global adaptive_connectivity_enabled 0
+
+cmd appops set "< app đã chọn >" MANAGE_EXTERNAL_STORAGE allow
+cmd appops set "< app đã chọn >" LEGACY_STORAGE allow
+cmd appops set "< app đã chọn >" WRITE_SETTINGS allow
+cmd appops set "< app đã chọn >" READ_EXTERNAL_STORAGE allow
+cmd appops set "< app đã chọn >" RUN_ANY_IN_BACKGROUND allow
+cmd appops set "< app đã chọn >" RUN_IN_BACKGROUND allow
+cmd appops set "< app đã chọn >" START_FOREGROUND allow
+cmd appops set "< app đã chọn >" GET_USAGE_STATS deny
+cmd sensorservice set-uid-state "< app đã chọn >" activity
+cmd shortcut reset-throttling "< app đã chọn >"
+cmd shortcut reset-all-throttling "< app đã chọn >"
+cmd device_config get game_overlay "< app đã chọn >" 
+
+cmd device_config put connectivity "< app đã chọn >" lowBatteryMode=false
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,highPerformanceMode=true 
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,optimizeCPUUsage=true  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,gpuOverclock=enabled  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,disablePowerSaving=true 
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,refreshRate=144
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,touchSamplingRate=960 
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,disableFrameRateCap=false  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,frameTimingOptimization=enabled  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,gpuSyncInterval=0 
+
+cmd device_config put game_overlay "< app đã chọn >" mode=2,enableDynamicRefreshRate=false:mode=3,enableDynamicRefreshRate=false
+cmd device_config put game_overlay "< app đã chọn >" mode=2,lockRefreshRate=true:mode=3,lockRefreshRate=true
+cmd device_config put game_overlay "< app đã chọn >" mode=2,refreshRateLatencyOptimized=true:mode=3,refreshRateLatencyOptimized=true 
+
+# nhạy game nha dán riêng nha
+cmd device_config put game_overlay "< app đã chọn >" mode=3,touchSamplingRate=1000  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,touchResponseTime=1  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,touchPrecision=high 
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,disableTouchDelay=true  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,enableMultiTouch=true  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,touchSensitivity=high  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,touchFeedbackIntensity=high  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,gestureRecognition=true  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=3,enableEdgeTouch=true  
+
+cmd device_config put game_overlay "< app đã chọn >" mode=2,inputLatencyReduction=true:mode=3,inputLatencyReduction=true 
+
+settings put system windowsmgr.max_events_per_sec 120
+settings put system view.touch_slop 6
+settings put system view.scroll_friction 0.015
+settings put system ro.min_pointer_dur 8
+settings put global input_thread_priority 90
+settings put global render_thread_priority 90
