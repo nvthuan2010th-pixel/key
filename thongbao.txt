@@ -1,1 +1,29 @@
-Nvthuandz
+App được tạo ra bởi Nvthuandz 
+Chức năng:
++Make cấu hình
++Tạo mod skin nhân vật
+Tính năng Tối Ưu:
+
++ Tăng hiệu suất tối ưu game ff và ff max
+
++ Tối ưu ram
+
++ Dọn dẹp bộ nhớ đệm
+
++ Đóng ứng dụng chạy ngầm
+
++ Tăng nhạy cảm ứng siêu nhạy (Không buff màn)
+
+Lưu ý:
+
++ Ứng dụng có 2 chức năng cơ bản ae tự chỉnh còn phần nhạy và tăng tốc game là ở phần công tác ở giữa bật là sử dụng luôn còn không sử dụng thì tắt đi
+
++ Ứng dụng bắt buộc sử dụng shizuku để hoạt động (hỗ trợ cho Android có gỡ lỗi usb hoặc gỡ lỗi wifi)
+
++ Root và không root đều có thể xài bình thường
+
++ Không được phép buff màn hay chỉnh dpi khi sử dụng app
+
++ Tăng nhạy một số dòng máy sẽ không hỗ trợ
+
++ Phải để đồ họa freefire ở mức thấp nhất khi sử dụng app
